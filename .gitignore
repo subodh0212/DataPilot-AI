@@ -1,0 +1,19 @@
+.next
+node_modules
+__pycache__/
+.pytest_cache/
+out
+dist
+coverage
+.env
+.env*.local
+.backend.*
+.next-dev*.log
+.next-dev*.err
+datapilot-ai-code/
+datapilot-ai-code - Copy/
+*.zip
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
